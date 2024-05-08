@@ -41,23 +41,23 @@ Tietueen viennit ja tuonnit näkyvät Tapahtumat-välilehdellä.
 # Raporttinäkymä
 Liitännäisen raporttinäkymässä näkyvät kaikki viennit ja tuonnit.
 
-### Paikalliskannassa siirrot on tuonteja.
+Paikalliskannassa siirrot on tuonteja.
 
 ![Screenshot 2024-05-08 at 12-57-56 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/6cef755d-1a13-4506-9f57-532187841113)
 
-### Tätissä on vientejä ja tuonteja.
+Tätissä on vientejä ja tuonteja.
 
 ![Screenshot 2024-05-08 at 13-08-21 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/fe78c992-536a-49a2-b761-a5383112ad2e)
 
-### Siirrettäviä tietuetta voi tarkastella tarkemmin </>-ikonista.
+Siirrettäviä tietuetta voi tarkastella tarkemmin </>-ikonista.
 
 ![Screenshot 2024-05-08 at 12-58-10 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/1269cfdf-a3aa-4787-ae69-082dba68fb47)
 
-### Uudet osakohteet liikkuvat yksin, muuten osakohteet näkyvät emon kanssa.
+Uudet osakohteet liikkuvat yksin, muuten osakohteet näkyvät emon kanssa.
 
 ![Screenshot 2024-05-08 at 13-00-29 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/fd6923b7-c9ec-4a17-a691-f8e7751d6259)
 
-### Aktivointiarvon voi tarkistaa ja vaihtaa omasta välilehdestä.
+Aktivointiarvon voi tarkistaa ja vaihtaa omasta välilehdestä.
 
 ![Screenshot 2024-05-08 at 13-02-24 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/be147f8f-0ea8-4eb8-b2c7-149db75c2384)
 
