@@ -19,8 +19,8 @@ Käyttäjät lisätään omasta välilehdeltä. Käyttäjät vaativat rajapinnan
 Tuontia varten on määritelty oletuskäyttäjä, jonka avulla voidaan tuoda manuaalisesti tietueita paikalliskantaan. Tämä käyttäjä lisätään rajapinnan asetukseen "Tuonnin oletuskäyttäjä".
 ![Screenshot 2024-05-08 at 12-19-52 Koha-Suomi - Tietuesiirtäjä - Asetukset](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/9fb940d0-7ead-4ced-adf1-89b9962ec9a3)
 
-### Melinda-vienti
-Vientiä varten pitää olla jokaisella käyttäjällä tunnus ja salasana ja Tätissä oleva käyttäjän borrowernumber tulee linkittää käyttäjään, muuten vienti ei onnistu.
+### Vientikäyttäjä
+Melinda ja Vaari-vientiä varten pitää olla jokaisella käyttäjällä tunnus ja salasana ja Tätissä oleva käyttäjän borrowernumber tulee linkittää käyttäjään, muuten vienti ei onnistu.
 ![Screenshot 2024-05-08 at 12-20-14 Koha-Suomi - Tietuesiirtäjä - Asetukset](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/8693765f-4cd6-4508-9b9f-c9491538b364)
 
 # Raporttinäkymä
