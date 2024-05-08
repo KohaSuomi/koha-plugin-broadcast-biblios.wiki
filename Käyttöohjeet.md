@@ -41,9 +41,15 @@ Tietueen viennit ja tuonnit näkyvät Tapahtumat-välilehdellä.
 # Raporttinäkymä
 Liitännäisen raporttinäkymässä näkyvät kaikki viennit ja tuonnit.
 
+### Paikalliskannassa siirrot on tuonteja.
+
 ![Screenshot 2024-05-08 at 12-57-56 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/6cef755d-1a13-4506-9f57-532187841113)
 
-### Jonossa olevaa tietuetta voi tarkastella tarkemmin </>-ikonista.
+### Tätissä on vientejä ja tuonteja.
+
+![Screenshot 2024-05-08 at 13-08-21 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/fe78c992-536a-49a2-b761-a5383112ad2e)
+
+### Siirrettäviä tietuetta voi tarkastella tarkemmin </>-ikonista.
 
 ![Screenshot 2024-05-08 at 12-58-10 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/1269cfdf-a3aa-4787-ae69-082dba68fb47)
 
