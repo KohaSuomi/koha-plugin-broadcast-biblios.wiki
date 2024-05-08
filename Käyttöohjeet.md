@@ -1,1 +1,1 @@
-Welcome to the koha-plugin-broadcast-biblios wiki!
+Tältä sivulta löydät Tietuesiirtäjän ohjeet.
