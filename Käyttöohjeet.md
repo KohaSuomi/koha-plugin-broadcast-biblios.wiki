@@ -61,3 +61,7 @@ Aktivointiarvon voi tarkistaa ja vaihtaa omasta välilehdestä.
 
 ![Screenshot 2024-05-08 at 13-02-24 Koha-Suomi - Tietuesiirtäjä](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/be147f8f-0ea8-4eb8-b2c7-149db75c2384)
 
+## Tietueiden versiohallinta
+Tietueita voi palauttaa edelliseen versioon muutoslokin kautta.
+![Screenshot 2024-05-13 at 10-07-42 Results › Log viewer › Tools › Koha](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/0fe92545-2ee4-41a2-92ea-58756f548a94)
+
