@@ -40,25 +40,15 @@ Record exports and imports are shown on the Events tab.
 ![Screenshot 2024-05-08 at 12-46-56 Details for Next first 50 songs you should play on bass  › Catalog › Koha](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/7591ad70-5bef-4ad1-a291-d7f677b7fe10)
 
 # Report View
-The plugin's report view shows all exports and imports.
+The plugin's report view shows all exports and imports. New component parts are transferred alone, otherwise they are shown with the host.
 
-![Screenshot 2024-05-08 at 12-57-56 Koha-Suomi - Record Transfer](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/6cef755d-1a13-4506-9f57-532187841113)
-
-![Screenshot 2024-05-08 at 13-08-21 Koha-Suomi - Record Transfer](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/fe78c992-536a-49a2-b761-a5383112ad2e)
+![Screenshot 2024-05-08 at 13-08-21 Koha-Suomi - Record Transfer](https://github.com/user-attachments/assets/b454268c-b286-4d53-b0ab-6f103d7d30d8)
 
 Transferable records can be examined in more detail with the </>-icon.
+![Screenshot 2024-05-08 at 13-08-21 Koha-Suomi - Record Transfer code](https://github.com/user-attachments/assets/c0f90fab-74be-4b55-b0e3-53c2e10350f1)
 
-![Screenshot 2024-05-08 at 12-58-10 Koha-Suomi - Record Transfer](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/1269cfdf-a3aa-4787-ae69-082dba68fb47)
-
-New component parts are transfered alone, otherwise they are shown with the host.
-
-![Screenshot 2024-05-08 at 13-00-29 Koha-Suomi - Record Transfer](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/fd6923b7-c9ec-4a17-a691-f8e7751d6259)
 
 The activation value can be checked and changed from its own tab.
 
-![Screenshot 2024-05-08 at 13-02-24 Koha-Suomi - Record Transfer](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/be147f8f-0ea8-4eb8-b2c7-149db75c2384)
-
-## Record Version Control
-Records can be reverted to a previous version via the change log.
-![Screenshot 2024-05-13 at 10-07-42 Results › Log viewer › Tools › Koha](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/0fe92545-2ee4-41a2-92ea-58756f548a94)
+![Screenshot 2024-05-08 at 13-02-24 Koha-Suomi - Record Transfer](https://github.com/user-attachments/assets/e5942b8f-88b1-45aa-8903-63a38df2f5ac)
 
