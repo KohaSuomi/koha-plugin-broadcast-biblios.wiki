@@ -8,20 +8,21 @@ Interfaces and users can be configured from the plugin settings.
 There are two types of interfaces in the Broadcast biblios tool: import or export. There can be made exports and imports between Kohas and export with Finnish Melinda and Vaari.
 
 ### Import Interface
-![Screenshot 2024-05-08 at 12-11-48 Koha-Suomi - Record Transfer - Settings](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/e76d66aa-0526-4904-ae26-625dc0c54f5d)
+<img width="955" height="955" alt="image" src="https://github.com/user-attachments/assets/59ebef6f-7d0d-4031-9c4d-8e1506c7e7d1" />
+
 ### Export Interface
-![Screenshot 2024-05-08 at 12-15-52 Koha-Suomi - Record Transfer - Settings](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/c9b4b40b-be96-4931-b315-2c8187ddd41f)
+<img width="937" height="1081" alt="image" src="https://github.com/user-attachments/assets/737d3e13-4e1a-4e09-a74b-c0544e24ee48" />
 
 ## Adding Users
 Users require an interface, so an interface must be defined first. Authentication between Koha to Koha is made with OAUTH2, so create API keys and add them to settings.
 
+<img width="954" height="851" alt="image" src="https://github.com/user-attachments/assets/48993968-c63a-4d5f-a788-e7da5789597f" />
+
 ### Import User
 This user is added to the interface setting "Default import user". Get the user credentials from external Koha.
-![Screenshot 2024-05-08 at 12-19-52 Koha-Suomi - Record Transfer - Settings](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/9fb940d0-7ead-4ced-adf1-89b9962ec9a3)
 
 ### Export User
 Create users for every exporting interface. Create credentials to local Koha and to external.
-![Screenshot 2024-05-08 at 12-20-14 Koha-Suomi - Record Transfer - Settings](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios/assets/1818117/8693765f-4cd6-4508-9b9f-c9491538b364)
 
 # Activating Records for Import
 Records are mainly activated for import via a cron job, set_active_records.pl. Activation can also be done manually from the record view, and an active record shows a green link icon.
