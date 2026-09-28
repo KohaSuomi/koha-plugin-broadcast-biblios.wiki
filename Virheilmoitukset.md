@@ -9,6 +9,7 @@
 * **Conflict Modification history mismatch (CAT) with existing record.** (Tietue on ehtinyt muuttua ja kentät eivät täsmää. Kokeile viedä uudestaan).
 * **Unprocessable Entity Error in record. Error while serializing record. Record is invalid...** (Tietueessa on luultavasti ylimääräisiä välilyöntejä tai rivivaihtoja. Korjaa ne ennen viemistä.).
 * **Unauthorized** (Tunnus ei toimi).
+* **Inactivity timeout** Liittyy verkon hidasteluun. Siirto ei onnistu riittävän nopeasti.
 
 ## Tuonti-virheet
 
